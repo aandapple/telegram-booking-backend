@@ -4,6 +4,18 @@ Telegram-бот для записи клиентов в образователь
 
 Это backend-проект: вся логика работает на сервере, хранит данные в SQLite и общается с Telegram через `python-telegram-bot`.
 
+## Live Demo
+
+- Telegram bot: TODO add link (for example: `https://t.me/your_bot_name`)
+- Video demo: TODO add link (YouTube/Loom)
+- Screenshots/GIF: TODO add media files to `assets/` and update links below
+
+### Demo Media
+
+- Booking flow screenshot: `assets/booking-flow.png`
+- Admin panel screenshot: `assets/admin-panel.png`
+- Payment flow GIF: `assets/payment-flow.gif`
+
 ## Что умеет проект
 
 - Запись клиентов на услуги через Telegram
@@ -50,6 +62,21 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Deploy
+
+Простой путь для портфолио: Render или Railway.
+
+1. Создайте новый Web Service из этого репозитория.
+2. Укажите команду установки: `pip install -r requirements.txt`
+3. Укажите стартовую команду: `python main.py`
+4. Добавьте переменные окружения:
+	- `BOT_TOKEN`
+	- `ADMIN_IDS`
+	- `GOOGLE_SHEETS_ID` (optional)
+	- `PAYMENT_TOKEN` (optional)
+
+После деплоя добавьте ссылку на бота и короткое видео-демо в секцию Live Demo.
+
 ## Безопасная публикация на GitHub
 
 Перед выкладкой в публичный репозиторий проверьте, что в нем нет:
@@ -61,6 +88,13 @@ python main.py
 - `venv/`
 
 Для этого проекта уже подготовлен шаблон [`.env.example`](.env.example).
+
+### Текущая проверка репозитория
+
+- `.env` не отслеживается
+- `bot_data.db` не отслеживается
+- `credentials.json` не отслеживается
+- `venv/` не отслеживается
 
 ## Как подать в портфолио
 
