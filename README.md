@@ -4,17 +4,24 @@ Telegram-бот для записи клиентов в образователь
 
 Это backend-проект: вся логика работает на сервере, хранит данные в SQLite и общается с Telegram через `python-telegram-bot`.
 
-## Live Demo
+## Live Demo & Screenshots
 
-- Telegram bot: TODO add link (for example: `https://t.me/your_bot_name`)
-- Video demo: TODO add link (YouTube/Loom)
-- Screenshots/GIF: TODO add media files to `assets/` and update links below
+**Bot:** Available on request  
+**Video Demo:** Available on request  
 
-### Demo Media
+### Core Features Screenshots
 
-- Booking flow screenshot: `assets/booking-flow.png`
-- Admin panel screenshot: `assets/admin-panel.png`
-- Payment flow GIF: `assets/payment-flow.gif`
+#### Client Booking Flow
+![Booking Flow](assets/booking-flow.png)
+*Client-side booking process: selecting specialist, service, date, time, and entering contact information with multi-participant support*
+
+#### Admin Dashboard
+![Admin Panel](assets/admin-panel.png)
+*Administrator panel: viewing new bookings with full details, managing statuses, and confirming appointments*
+
+#### Financial Integration
+![Google Sheets Integration](assets/sheets-integration.png)
+*Automatic income tracking: bookings sync to Google Sheets for financial reporting and expense management*
 
 ## Что умеет проект
 
